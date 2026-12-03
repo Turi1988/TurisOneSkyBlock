@@ -11,6 +11,8 @@ Minecraft Bedrock OneBlock project archive. This repository preserves the suppli
 | V1.3 project files | [TuriOneSkyBlock_V1_3_Projektdateien.zip](versions/TuriOneSkyBlock_V1_3_Projektdateien.zip) | ZIP archive |
 | V1.3 MenuUpdate | [TuriOneSkyBlock_V1_3_MenuUpdate.zip](versions/TuriOneSkyBlock_V1_3_MenuUpdate.zip) | ZIP archive |
 | V1.3 add-on | [TuriOneSkyBlock_V1_3.mcaddon](versions/TuriOneSkyBlock_V1_3.mcaddon) | Bedrock add-on |
+| V1.4b | [TurisOneSkyBlock_V1_4b.zip](versions/TurisOneSkyBlock_V1_4b.zip) | ZIP archive |
+| V1.5 | [TurisOneSkyBlock_V1_5.zip](versions/TurisOneSkyBlock_V1_5.zip) | ZIP archive |
 
 Download a file from the table above, or use **Code → Download ZIP** to get the full repository.
 
