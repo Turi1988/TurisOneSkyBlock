@@ -1,4 +1,4 @@
-# TuriOneSkyBlock
+# TurisOneSkyBlock
 
 Minecraft Bedrock OneBlock project archive. This repository preserves the supplied project versions and add-on package in their original formats.
 
